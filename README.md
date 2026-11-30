@@ -4,7 +4,7 @@
 
 - **Repository platform:** GitHub
 - **Repository URL:** https://github.com/mbadawi1989/build-ml-pipeline-for-short-term-rental-prices
-- **Public W&B project:** https://wandb.ai/<your-wandb-entity>/nyc_airbnb
+- **Public W&B project:** https://wandb.ai/m_89b-gedco/nyc_airbnb
 
 ## Future improvements
 
