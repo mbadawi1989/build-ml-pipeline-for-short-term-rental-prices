@@ -3,7 +3,7 @@
 ## Project links (submission)
 
 - **Repository platform:** GitHub
-- **Repository URL:** https://github.com/<your-github-username>/build-ml-pipeline-for-short-term-rental-prices
+- **Repository URL:** https://github.com/mbadawi1989/build-ml-pipeline-for-short-term-rental-prices
 - **Public W&B project:** https://wandb.ai/<your-wandb-entity>/nyc_airbnb
 
 ## Future improvements
