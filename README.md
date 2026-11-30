@@ -1,4 +1,21 @@
 # Build an ML Pipeline for Short-Term Rental Prices in NYC
+
+## Project links (submission)
+
+- **Repository platform:** GitHub
+- **Repository URL:** https://github.com/<your-github-username>/build-ml-pipeline-for-short-term-rental-prices
+- **Public W&B project:** https://wandb.ai/<your-wandb-entity>/nyc_airbnb
+
+## Future improvements
+
+- **Better EDA and features:** add visualizations, use the `minimum_nights` and `availability_365` outliers, and derive features such as distance to Manhattan from latitude/longitude.
+- **Other models:** add a separate step (for example LightGBM or XGBoost) that produces its own model export, so models can be compared in W&B.
+- **Wider hyperparameter search:** use a Hydra sweeper (Optuna) instead of a grid search.
+- **Stronger data checks:** add tests on `minimum_nights`, missing-value rates, and drift in the price distribution against the `reference` dataset.
+- **Automation:** retrain weekly on a schedule in CI, and promote a model to `prod` automatically when its test MAE is better than the current one.
+
+---
+
 You are working for a property management company renting rooms and properties for short periods of 
 time on various rental platforms. You need to estimate the typical price for a given property based 
 on the price of similar properties. Your company receives new data in bulk every week. The model needs 
