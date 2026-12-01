@@ -6,6 +6,15 @@
 - **Repository URL:** https://github.com/mbadawi1989/build-ml-pipeline-for-short-term-rental-prices
 - **Public W&B project:** https://wandb.ai/m_89b-gedco/nyc_airbnb
 
+## Results
+
+| Model | Data | Validation MAE | Test MAE | Test R² |
+|---|---|---|---|---|
+| `random_forest_export:prod` (v12, `max_tfidf_features=30`, `max_features=0.33`) | `sample1.csv` | 33.80 | 33.28 | 0.581 |
+
+Validation and test MAE are close, so the selected model does not overfit. Release `1.0.1` retrained on
+`sample2.csv` reached a validation MAE of 31.90.
+
 ## Future improvements
 
 - **Better EDA and features:** add visualizations, use the `minimum_nights` and `availability_365` outliers, and derive features such as distance to Manhattan from latitude/longitude.
@@ -649,11 +658,9 @@ you have trained your new model on the new data.
 
 ## Submission
 
-Replace these fields in your copy of this README with your own links and platform choice:
-
-- **W&B project:** `https://wandb.ai/<username-or-team>/nyc_airbnb`
-- **Source repository platform:** `GitHub` or `Azure Repos`
-- **Source repository:** your actual GitHub repository URL or Azure Repos URL
+- **W&B project:** https://wandb.ai/m_89b-gedco/nyc_airbnb
+- **Source repository platform:** GitHub
+- **Source repository:** https://github.com/mbadawi1989/build-ml-pipeline-for-short-term-rental-prices
 
 Submit the same information in **Submission Details**:
 
